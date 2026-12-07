@@ -1,0 +1,15 @@
+# Local build & agent artifacts
+BUILD_LOG.md
+.agents/
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
