@@ -1,7 +1,7 @@
 # sqlite-lens
 
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/arsh1501a-cpu/sqlite-lens)
+[![Cross-OS CI](https://github.com/arsh1501a-cpu/sqlite-lens/actions/workflows/ci.yml/badge.svg)](https://github.com/arsh1501a-cpu/sqlite-lens/actions/workflows/ci.yml) [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/arsh1501a-cpu/sqlite-lens)
 
 **Zero-dependency SQLite schema diff, 12-step migration planner, `EXPLAIN QUERY PLAN` index advisor, and offline HTML ERD explorer.**
 
