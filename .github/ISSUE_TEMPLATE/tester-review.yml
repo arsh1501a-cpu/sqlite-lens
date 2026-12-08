@@ -1,0 +1,46 @@
+name: Tester Review & Independent Feedback
+description: Share real test results, edge cases, or UX feedback after trying sqlite-lens
+title: "[Tester Review] "
+labels: ["feedback", "tester-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing sqlite-lens independently! Unfiltered bug reports, accuracy edge cases, and UX feedback are welcome.
+  - type: dropdown
+    id: env
+    attributes:
+      label: Where did you test it?
+      options:
+        - GitHub Codespaces (browser sandbox)
+        - Local Linux
+        - Local macOS
+        - Local Windows
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Overall verdict
+      options:
+        - Worked smoothly as expected
+        - Worked with minor friction / quirks
+        - Incorrect output or missed edge case
+        - Crashed / failed to run
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: SQLite schema / DDL / query analyzed
+      placeholder: |
+        sqlite-lens inspect your_schema.sql
+        # or diff / advisor / erd output
+    validations:
+      required: true
+  - type: textarea
+    id: improvements
+    attributes:
+      label: What broke, confused you, or should be improved?
+    validations:
+      required: false

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open Discussion / General Q&A
+    url: https://github.com/arsh1501a-cpu/sqlite-lens/discussions
+    about: Ask questions, share test results, or discuss ideas in GitHub Discussions.

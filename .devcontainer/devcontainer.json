@@ -1,0 +1,12 @@
+{
+  "name": "sqlite-lens Cloud Sandbox",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11-bookworm",
+  "postCreateCommand": "pip install --no-cache-dir -e . && python -B -m unittest discover -s tests -v && echo 'Ready! Run: sqlite-lens --help'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}

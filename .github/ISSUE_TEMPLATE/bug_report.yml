@@ -1,0 +1,18 @@
+name: Bug Report
+description: Report a crash, incorrect result, or cross-platform issue in sqlite-lens
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Python version, OS, schema snippet (no sensitive data), and exact error.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual error or unexpected behavior
+    validations:
+      required: true
